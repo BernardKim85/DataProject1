@@ -1,0 +1,4 @@
+species_name,number_of_penguins,mean_bill_length_mm,mean_bill_depth_mm,mean_flipper_length_mm,mean_body_mass_kg
+Adelie,2,40.5,18.0,185.0,4.0
+Chinstrap,1,48.0,17.0,200.0,4.0
+Gentoo,2,48.0,15.0,215.0,5.0

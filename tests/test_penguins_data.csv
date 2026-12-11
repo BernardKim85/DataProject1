@@ -1,0 +1,7 @@
+species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year
+Adelie,Torgersen,39,17,180,3800,male,2009
+Adelie,Biscoe,42,19,190,4200,female,2007
+Gentoo,Biscoe,46,14,210,4500,female,2008
+Gentoo,Biscoe,50,16,220,5500,male,2009
+Chinstrap,Dream,48,17,200,4000,female,2007
+Chinstrap,Dream,50,18,210,NA,male,2008
